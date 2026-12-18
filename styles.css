@@ -132,6 +132,21 @@ h2 { margin-bottom: 2rem; font-size: 3.25rem; }
 .tableau-section h2 { font-size: 1.75rem; }
 .tableau-frame { width: 100%; min-height: 650px; }
 .tableau-frame iframe { display: block; width: 100%; height: min(78vh, 920px); min-height: 650px; border: 0; }
+.about-highlights { padding: 4rem 3rem 5rem; background: #080d18; }
+.about-feature { width: 100%; max-width: 75rem; margin: 0 auto; }
+.about-feature + .about-feature { margin-top: 4rem; padding-top: 3.5rem; border-top: 1px solid #292f39; }
+.feature-heading { max-width: 58rem; margin: 0 auto 1.5rem; text-align: center; }
+.feature-kicker { margin: 0 0 .45rem; color: #91c2ff; font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.feature-heading h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.7rem); }
+.feature-heading > p:not(.feature-kicker) { margin: .65rem 0; color: #d8e2f0; }
+.feature-link { display: inline-flex; align-items: center; gap: .45rem; margin-top: .35rem; color: #91c2ff; font-weight: 700; text-decoration: none; }
+.feature-link:hover, .feature-link:focus-visible { color: #fff; text-decoration: underline; }
+.about-tableau-frame { overflow: hidden; width: 100%; min-height: 650px; border: 1px solid #263b58; border-radius: .9rem; background: #101826; box-shadow: 0 20px 55px rgba(0,0,0,.35); }
+.about-tableau-frame iframe { display: block; width: 100%; height: min(78vh, 900px); min-height: 650px; border: 0; }
+.about-video-frame { overflow: hidden; width: min(100%, 480px); aspect-ratio: 9 / 16; margin: 0 auto; border: 1px solid #263b58; border-radius: .9rem; background: #05080e; box-shadow: 0 20px 55px rgba(0,0,0,.35); }
+.about-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.athletic-link { display: flex; width: fit-content; justify-content: center; margin: 1.2rem auto 0; padding: .7rem 1rem; border: 1px solid #6ca9ff; border-radius: 999px; background: #155fc2; color: #fff; }
+.athletic-link:hover, .athletic-link:focus-visible { background: #2878df; text-decoration: none; }
 
 @media (max-width: 767px) {
   .page-menu { top: .75rem; right: .75rem; }
@@ -149,4 +164,8 @@ h2 { margin-bottom: 2rem; font-size: 3.25rem; }
   .tableau-section { min-height: 0; padding-top: 5rem; }
   .tableau-section h2 { margin-bottom: 1.25rem; }
   .tableau-frame iframe { height: 760px; min-height: 760px; }
+  .about-highlights { padding: 3rem 1rem; }
+  .about-feature + .about-feature { margin-top: 3rem; padding-top: 2.5rem; }
+  .about-tableau-frame { min-height: 650px; }
+  .about-tableau-frame iframe { height: 700px; min-height: 700px; }
 }
