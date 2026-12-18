@@ -40,7 +40,7 @@ const questions = [
     displayAnswer: "The Holy War"
   },
   {
-    prompt: "How many conference championships has BYU won, according to the article? Enter a number.",
+    prompt: "How many conference championships has BYU won, according to Wikipedia? Enter a number.",
     answers: ["23", "twenty three", "twenty-three"],
     displayAnswer: "23"
   },
