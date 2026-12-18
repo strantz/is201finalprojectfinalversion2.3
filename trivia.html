@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Timed BYU Cougars football trivia for Strantz Mangisi's website">
+  <title>BYU Football Trivia | Strantz Mangisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="trivia.css">
+</head>
+<body class="trivia-page">
+  <details class="page-menu">
+    <summary>Pages <span aria-hidden="true">⌄</span></summary>
+    <div class="page-menu-list">
+      <a href="index.html#about">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="tableau-skills.html">Tableau Skills</a>
+      <a href="athletic-bests.html">Athletic Bests</a>
+      <a href="trivia.html" aria-current="page">BYU Football Trivia</a>
+    </div>
+  </details>
+
+  <div class="scanlines" aria-hidden="true"></div>
+  <img class="mascot-watermark" src="assets/byu-quiz-mascot.png" alt="" aria-hidden="true">
+  <div class="corner-brand" aria-label="BYU Cougars">
+    <img class="corner-mascot" src="assets/byu-quiz-mascot.png" alt="" aria-hidden="true">
+    <a href="https://commons.wikimedia.org/wiki/File:BYU_Cougars_logo.svg" target="_blank" rel="noreferrer" aria-label="BYU Cougars athletics logo source">
+      <img class="byu-logo" src="https://upload.wikimedia.org/wikipedia/commons/9/95/BYU_Cougars_logo.svg" alt="BYU Cougars">
+    </a>
+  </div>
+
+  <main class="trivia-wrap">
+    <header class="trivia-header">
+      <a class="home-link" href="index.html">← Strantz Mangisi</a>
+      <p class="eyebrow">BYU Cougars · Quick Challenge</p>
+      <h1>Football Trivia</h1>
+      <p class="intro">Ten questions. Twenty seconds each. How well do you know Cougar football?</p>
+    </header>
+
+    <section class="game-shell" aria-label="BYU football trivia game">
+      <div class="hud" aria-label="Game status">
+        <div class="hud-card timer-card">
+          <span class="hud-label">TIME LEFT</span>
+          <strong id="timer" aria-live="off">20</strong>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-blocks" id="progress-blocks" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"></div>
+          <span class="hud-label" id="question-count">READY TO PLAY</span>
+        </div>
+        <div class="hud-card score-card">
+          <span class="hud-label">SCORE</span>
+          <strong id="score">0</strong>
+        </div>
+      </div>
+
+      <div class="question-panel">
+        <div id="start-screen" class="start-screen">
+          <p class="prompt-kicker">COUGAR KNOWLEDGE CHECK</p>
+          <h2>Ready to play?</h2>
+          <p>Type your answer before the clock reaches zero. Answers are not case-sensitive.</p>
+          <button class="action-button" id="start-button" type="button">Start trivia</button>
+        </div>
+
+        <div id="play-screen" class="play-screen" hidden>
+          <p class="prompt-kicker" id="prompt-kicker">QUESTION 1</p>
+          <h2 id="question-text" tabindex="-1">Question text</h2>
+          <form id="answer-form" class="answer-form">
+            <label class="visually-hidden" for="answer-input">Your answer</label>
+            <input id="answer-input" name="answer" type="text" placeholder="Type your answer…" autocomplete="off" required>
+            <button class="action-button" id="submit-button" type="submit">Submit answer</button>
+          </form>
+          <div class="feedback-row" aria-live="polite" aria-atomic="true">
+            <p id="feedback" class="feedback">Your answer will appear here.</p>
+          </div>
+        </div>
+
+        <div id="result-screen" class="result-screen" hidden>
+          <p class="prompt-kicker">FINAL SCORE</p>
+          <h2 id="result-title">Nice work!</h2>
+          <p id="result-copy"></p>
+          <button class="action-button" id="play-again-button" type="button">Play again</button>
+        </div>
+      </div>
+
+      <div class="game-footer">
+        <span>Free-response · 20 seconds per question</span>
+        <a href="https://en.wikipedia.org/wiki/BYU_Cougars_football" target="_blank" rel="noreferrer">Question facts: BYU Cougars football ↗</a>
+      </div>
+    </section>
+    <footer class="site-credit">Built for Cougar fans <span aria-hidden="true">·</span> <a href="index.html">Back to the main page</a></footer>
+  </main>
+
+  <script src="trivia.js" defer></script>
+</body>
+</html>
